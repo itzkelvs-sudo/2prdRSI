@@ -19,5 +19,11 @@
   "AUDNZD=X",
   "GBPAUD=X",
   "GBPCAD=X",
-  "NZDJPY=X"
+  "NZDJPY=X",
+  "USDCNY=X",
+  "USDMXN=X",
+  "USDZAR=X",
+  "USDSEK=X",
+  "USDNOK=X",
+  "USDTRY=X"
 ]
